@@ -38,14 +38,6 @@ A full AS-REP Roasting attack chain executed in a self-built Active Directory la
 - Use gMSA for service accounts
 - Monitor Event ID 4768 with `PreAuthType = 0`
 
-## Troubleshooting Notes
-
-| Issue | Root Cause | Fix |
-|-------|-----------|-----|
-| `0x80005000` LDAP error | Logged in as a user not present in AD | Switched to valid domain account |
-| `Invalid IP address` | Script received two DC IPs | Passed `-Server` explicitly |
-| `ModuleNotFoundError: h11` | Missing dependency in netexec | Installed via pip / used impacket |
-
 ## Disclaimer
 
 Executed in a private, self-owned lab for educational purposes only.
